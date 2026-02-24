@@ -1,0 +1,6 @@
+.idea
+.venv
+build
+dist
+todos.spec
+example.py
